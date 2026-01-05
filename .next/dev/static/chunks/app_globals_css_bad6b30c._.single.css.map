@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/globals.css"],"sourcesContent":["* {\n  margin: 0;\n  padding: 0;\n}\na {\n  text-decoration: none;\n  color: #333;\n}\nbody {\n  min-width: 1280px;\n  overflow-x: hidden;\n}\nimg {\n  width: 100%;\n}\n.rc-md-editor .editor-container > .section {\n  border: none !important;\n}\n/* 全局滚动条样式 */\n::-webkit-scrollbar {\n  width: 10px; /* 垂直滚动条宽度 */\n  height: 10px; /* 水平滚动条高度 */\n}\n::-webkit-scrollbar-track {\n  background: #f1f1f1; /* 轨道颜色 */\n  border-radius: 8px; /* 圆角 */\n}\n::-webkit-scrollbar-thumb {\n  background: #ccc; /* 滑块颜色 */\n  border-radius: 8px; /* 滑块圆角 */\n  border: 2px solid #f1f1f1; /* 创建内边距效果 */\n}\n::-webkit-scrollbar-thumb:hover {\n  background: #999; /* 鼠标悬停颜色 */\n}\n/* 特定元素的滚动条 */\n.element-with-scrollbar {\n  overflow: auto;\n  scrollbar-width: thin; /* Firefox */\n  scrollbar-color: #888 #f1f1f1; /* Firefox */\n}\n.element-with-scrollbar::-webkit-scrollbar {\n  width: 8px;\n}\n.element-with-scrollbar::-webkit-scrollbar-thumb {\n  background: #888;\n}\n"],"names":[],"mappings":"AAAA;;;;;AAIA;;;;;AAIA;;;;;AAIA;;;;AAGA;;;;AAIA;;;;;AAIA;;;;;AAIA;;;;;;AAKA;;;;AAIA;;;;;;AAKA;;;;AAGA"}}]
+}

@@ -1,0 +1,209 @@
+.home-box {
+  width: 100vw;
+  min-height: 100vh;
+  padding-top: 60px;
+  box-sizing: border-box;
+  position: relative;
+  background-color: #f2f7fd;
+  .home_header {
+    width: 100vw;
+    height: 60px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 99;
+    background-color: #fff;
+    box-shadow: 0 0 3px 1px #0000001a;
+    display: flex;
+    justify-content: center;
+    .header_content {
+      width: 1200px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 50px;
+      .logo_text {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        .logo_box {
+          width: 30px;
+          height: 30px;
+          border-radius: 2px;
+          background-color: #0c4ff8;
+          color: #fff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 16px;
+          font-weight: bold;
+        }
+        .logo_info {
+          font-size: 14px;
+          line-height: 16px;
+          .info_text {
+            letter-spacing: 5px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #333;
+          }
+          .info_desc {
+            font-weight: bold;
+            color: #252525;
+          }
+        }
+      }
+      .header_tab {
+        font-size: 16px;
+        color: #333;
+        user-select: none;
+        cursor: pointer;
+        &:hover {
+          color: #015ce5;
+        }
+      }
+    }
+  }
+  .home_container {
+    width: 100%;
+    min-width: 1200px;
+    padding: 20px;
+    box-sizing: border-box;
+    .home_content {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      background-color: #fff;
+      border-radius: 5px;
+      min-height: calc(100vh - 375px);
+      padding: 20px;
+      box-sizing: border-box;
+      .content_list {
+        width: 100%;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        .content_list_item {
+          width: 100%;
+          flex: 1;
+          display: flex;
+          gap: 15px;
+          .list_box {
+            width: calc(50% - 30px);
+            flex-shrink: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            .list_box_item {
+              width: 100%;
+              display: flex;
+              gap: 10px;
+              .list_box_text {
+                flex: 1;
+                min-width: 0;
+                .ellipsis_text:hover {
+                  cursor: pointer;
+                  user-select: none;
+                  color: #015ce5;
+                }
+              }
+              .list_box_time {
+                color: #999;
+              }
+            }
+          }
+          .list_line {
+            width: 1px;
+            border-right: 1px dashed #ccc;
+          }
+        }
+      }
+      .disclaimer {
+        width: 100%;
+        background-color: #fff0dc80;
+        padding: 10px 20px;
+        box-sizing: border-box;
+        font-size: 12px;
+        border-radius: 5px;
+      }
+    }
+  }
+  .home_page {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 30px 0;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+    .page_current {
+      cursor: pointer;
+      user-select: none;
+      width: 22px;
+      height: 25px;
+      border-radius: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      &:hover {
+        color: #ff0f1c;
+      }
+    }
+    .page_jump {
+      display: flex;
+      gap: 5px;
+      align-items: center;
+    }
+  }
+  .null_data {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: calc(100vh - 243px);
+  }
+  .home-foot {
+    width: 100vw;
+    min-width: 1200px;
+    height: 183px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    padding: 35px;
+    box-sizing: border-box;
+    background-color: #111;
+    .foot_link_list {
+      width: 1200px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      color: #99999920;
+      .link_item {
+        cursor: pointer;
+      }
+    }
+    .ip_map {
+      width: 1200px;
+      color: #ffffff70;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      .ip_map_link {
+        cursor: pointer;
+        margin-left: 10px;
+        color: #ffffff70;
+        &:hover {
+          color: #015ce5;
+        }
+      }
+    }
+    .foot_declare {
+      width: 1200px;
+      color: #ffffff70;
+    }
+  }
+}

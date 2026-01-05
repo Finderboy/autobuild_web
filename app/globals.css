@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+a {
+  text-decoration: none;
+  color: #333;
+}
+body {
+  min-width: 1280px;
+  overflow-x: hidden;
+}
+img {
+  width: 100%;
+}
+.rc-md-editor .editor-container > .section {
+  border: none !important;
+}
+/* 全局滚动条样式 */
+::-webkit-scrollbar {
+  width: 10px; /* 垂直滚动条宽度 */
+  height: 10px; /* 水平滚动条高度 */
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1; /* 轨道颜色 */
+  border-radius: 8px; /* 圆角 */
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc; /* 滑块颜色 */
+  border-radius: 8px; /* 滑块圆角 */
+  border: 2px solid #f1f1f1; /* 创建内边距效果 */
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #999; /* 鼠标悬停颜色 */
+}
+/* 特定元素的滚动条 */
+.element-with-scrollbar {
+  overflow: auto;
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: #888 #f1f1f1; /* Firefox */
+}
+.element-with-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+.element-with-scrollbar::-webkit-scrollbar-thumb {
+  background: #888;
+}
